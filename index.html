@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luthier & Co. | Musical Instruments</title>
+  <meta name="description" content="Shop guitars, pianos, drums and more. Premium instruments for every musician." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero reveal" style="--hero-image: url('https://source.unsplash.com/1600x900/?music,instruments');">
+      <div class="container hero__content">
+        <h1 class="hero__title"><span>Find Your Sound</span> with Instruments that Inspire</h1>
+        <p class="hero__subtitle">Curated guitars, keys, drums, and more — crafted for players at every level.</p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="/products.html">Shop Now</a>
+          <a class="btn btn-ghost" href="#categories">Explore Instruments</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section container reveal">
+      <header class="section__header">
+        <h2>Top Categories</h2>
+        <p>Hand-picked collections to get you playing.</p>
+      </header>
+      <div class="category-grid" id="category-grid">
+        <!-- Injected by JS from PRODUCTS categories -->
+      </div>
+    </section>
+
+    <section class="section container reveal" id="featured">
+      <header class="section__header">
+        <h2>Featured Instruments</h2>
+        <p>Our best-selling picks, tuned for performance.</p>
+      </header>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+
+    <section class="promo-banners section container reveal">
+      <div class="promo promo--amber">
+        <div>
+          <h3>Free Shipping</h3>
+          <p>On orders over $249 within the US.</p>
+        </div>
+        <a href="/products.html" class="btn btn-outline">Shop Deals</a>
+      </div>
+      <div class="promo promo--gold">
+        <div>
+          <h3>Extended Warranty</h3>
+          <p>Complimentary 2-year protection on select models.</p>
+        </div>
+        <a href="/products.html?category=Guitars" class="btn btn-outline">View Guitars</a>
+      </div>
+    </section>
+
+    <section class="section container reveal brand-story">
+      <div class="brand-story__content">
+        <h2>Our Story</h2>
+        <p>Born from a love of craftsmanship and performance, Luthier & Co. brings together boutique luthiers and legendary brands. We obsess over tonewoods, action, and resonance so you can focus on what matters most — making music.</p>
+      </div>
+      <div class="brand-story__image" style="background-image: url('https://source.unsplash.com/800x800/?guitar,wood');"></div>
+    </section>
+
+    <section class="section container reveal newsletter">
+      <div class="newsletter__card">
+        <h3>Join the Jam</h3>
+        <p>Get product drops, studio tips, and exclusive offers.</p>
+        <form id="newsletter-form" class="newsletter__form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!'); this.reset();">
+          <input type="email" required placeholder="Your email" aria-label="Email" />
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/data/products.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/components.js"></script>
+  <script src="/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.Home) window.Home.init && window.Home.init();
+    });
+  </script>
+</body>
+</html>
